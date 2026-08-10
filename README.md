@@ -14,7 +14,7 @@ The application allows users to set daily goals, mark goals as completed, track 
 
 ## 📸 Preview
 
-![Focus on Today](images/screenshot.png)
+![Focus on Today](images/Screenshot.png)
 
 ---
 
