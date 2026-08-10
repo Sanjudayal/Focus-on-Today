@@ -1,0 +1,202 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "poppins", sans-serif;
+  background-color: #48a3001a;
+}
+
+main {
+  margin: 0px 16px 16px;
+  padding-bottom: 16px;
+}
+.tittle {
+  color: #48a300;
+  font-size: 4rem;
+  font-weight: 700;
+  text-align: center;
+  margin: 16px auto;
+}
+
+.tittle span {
+  color: #61481c;
+}
+
+.app-container {
+  background-color: #fbfbfb;
+  max-width: 660px;
+  margin-inline: auto;
+  border-radius: 15px;
+  padding: 32px 42px;
+  box-shadow: 0 0 10px 2px rgba(0, 0, 0, 0.07);
+}
+.subtittle {
+  font-size: 2rem;
+  font-weight: 700;
+}
+@keyframes spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+.subtittle img {
+  vertical-align: middle;
+  height: 50px;
+  width: 50px;
+  animation: spin 5s linear infinite; /* Apply the "spin" animation */
+}
+
+.progress-label {
+  font-weight: 400;
+  color: #858585;
+  font-size: 16px;
+  margin-top: 30px;
+  margin-bottom: 18px;
+}
+
+.progress-bar {
+  height: 24px;
+  background-color: #48a3001a;
+  border-radius: 15px;
+  margin-top: 16px;
+  margin-bottom: 50px;
+}
+.progress-value {
+  width: 0;
+  height: 100%;
+  background-color: #48a300;
+  border-radius: 15px;
+  overflow: hidden;
+  transition: width 0.3s ease-in-out;
+}
+.progress-value span {
+  font-size: 14px;
+  vertical-align: middle;
+  color: #fbfbfb;
+  padding-left: 20px;
+  min-width: max-content;
+}
+
+.error-label {
+  color: #ff5151;
+  font-size: 14px;
+  display: none;
+  padding-top: 10px;
+}
+.show-error .error-label {
+  display: block;
+}
+
+.goal-container {
+  display: flex;
+  height: 82px;
+  border: 1px solid rgba(0, 0, 0, 0.1);
+  border-radius: 17px;
+  align-items: center;
+  padding: 0px 22px;
+  background-color: #fff;
+  margin: 24px 0px;
+}
+
+.custom-checkbox {
+  height: 24px;
+  width: 24px;
+  border-radius: 50%;
+  border: 2px solid rgba(97, 72, 28, 0.3);
+  flex-shrink: 0;
+  cursor: pointer;
+}
+.goal-input {
+  margin-left: 22px;
+  height: 100%;
+  font-family: inherit;
+  font-size: 16px;
+  outline: none;
+  border: none;
+  /* flex-grow: 1;
+    align-self: stretch; */
+  width: 100%;
+  font-weight: 500;
+}
+
+.goal-container::placeholder {
+  color: #d9d9d9;
+}
+
+.quote {
+  text-align: center;
+  font-weight: 500;
+  margin: 32px 0px;
+  font-size: 16px;
+}
+.copyright {
+  text-align: center;
+  font-size: 12px;
+  font-weight: 500;
+  color: #858585;
+}
+
+.completed .custom-checkbox {
+  background-color: #48a300;
+  border: #48a300;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.tick {
+  display: none;
+}
+
+.completed .tick {
+  display: block;
+}
+
+.completed .goal-input {
+  color: #48a300;
+  text-decoration-line: line-through;
+}
+
+@media (max-width: 768px) {
+  .tittle {
+    font-size: 32px;
+  }
+  .app-container {
+    padding: 16px 32px;
+  }
+  .subtittle {
+    font-size: 30px;
+  }
+  .tittle {
+    margin: 32px auto;
+  }
+  .goal-container {
+    height: 60px;
+    margin: 16px 0px;
+  }
+
+  .subtittle {
+    font-size: 1.5rem;
+  }
+  .subtittle img {
+    height: 30px;
+    width: 30px;
+  }
+  .progress-label {
+    font-size: 11px;
+    margin-top: 20px;
+  }
+  .progress-bar {
+    height: 22px;
+  }
+  .progress-value span {
+    font-size: 10px;
+    vertical-align: middle;
+  }
+}
