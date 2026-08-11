@@ -169,4 +169,4 @@ While building this project, I learned how to create a more interactive JavaScri
 
 GitHub: https://github.com/sanjudayal
 
-LinkedIn: https://linkedin.com/in/your-linkedin-profile
+LinkedIn: https://linkedin.com/in/sanjudayal
